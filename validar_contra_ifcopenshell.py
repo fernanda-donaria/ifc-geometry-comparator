@@ -15,8 +15,8 @@ COMO RODAR (dois comandos):
     python -I validar_contra_ifcopenshell.py "modelo.ifc"
     python -I validar_contra_ifcopenshell.py "modelo.ifc" --comparar pagina.json
 
-O pagina.json sai da página, aba Geometria -> "Copiar amostra de validação"
--> colar no Bloco de Notas -> salvar como pagina.json.
+O pagina.json sai da página: aba Geometria -> botão "Baixar amostra de
+validação". Salve-o na mesma pasta do arquivo IFC.
 
 A amostra traz poucos elementos de propósito: a página lê o schema por
 CONSTRUÇÃO, não por elemento, e o mesmo trecho de código lê toda extrusão do
@@ -401,7 +401,7 @@ def main():
 
     if not args.comparar:
         print("\nAgora exporte na página (aba Geometria, botão")
-        print('"Copiar amostra de validação"), salve como pagina.json e rode:')
+        print('"Baixar amostra de validação"), salve o pagina.json junto do IFC e rode:')
         print(f'  python -I "{os.path.basename(sys.argv[0])}" "{args.ifc}" --comparar pagina.json')
         return 0
 
