@@ -7,7 +7,7 @@ Versão **1.0.13** · arquivo único HTML · sem dependências · roda no navega
 
 ## O que faz
 
-Compara capturas de tela de um mesmo elemento IFC renderizado por dois visualizadores diferentes, usando distância de Hausdorff bidirecional calculada em pixels sobre as silhuetas extraídas. Gera um relatório com:
+Compara capturas de tela de um mesmo elemento IFC renderizado por dois visualizadores diferentes. Gera um relatório com:
 
 - Mapas de diferença (Referência × A, Referência × B, A × B)
 - P95 e média das distâncias em milímetros
